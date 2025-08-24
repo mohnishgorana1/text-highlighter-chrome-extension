@@ -1,0 +1,98 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  width: 380px;
+  max-height: 520px;
+  margin: 0;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-weight: bold;
+}
+
+/* Highlight card */
+#list {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.card {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 10px;
+  display: grid;
+  gap: 6px;
+  background: rgba(0,0,0,0.02);
+}
+
+.text {
+  font-size: 12px;
+}
+
+.meta {
+  font-size: 11px;
+  color: #555;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.summarize-btn {
+  background-color: #ffd900;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.summarize-btn:hover {
+  background-color: #e6c200;
+}
+
+.delete-btn {
+  background-color: rgb(90,90,90);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background-color: rgb(70,70,70);
+}
+
+/* Highlight summary */
+.highlight-summary {
+  white-space: pre-wrap;
+}
